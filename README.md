@@ -1,7 +1,11 @@
 # The Moonlit Maze
 
-An original maze game made for the make.fun "Make the best maze game" bounty
-(https://make.fun/bounty/best-maze-game-20261212-1200).
+[![make.fun](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200)
+![rank](https://make.fun/badge/best-maze-game-20261212-1200/mkqqcom2-jpg/moonlit-maze/rank.svg)
+![reward](https://make.fun/badge/best-maze-game-20261212-1200/mkqqcom2-jpg/moonlit-maze/reward.svg)
+
+An original maze game made for the make.fun "Make the best maze game" bounty:
+[https://make.fun/bounty/best-maze-game-20261212-1200](https://make.fun/bounty/best-maze-game-20261212-1200).
 
 Guide Miso, a lantern-carrying cat, through a moonlit hedge maze. Collect the
 5 golden stars hidden in dead ends and reach the glowing moon gate at the
